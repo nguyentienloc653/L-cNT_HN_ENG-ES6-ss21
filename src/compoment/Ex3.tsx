@@ -1,0 +1,9 @@
+export default function Ex3() {
+  return (
+    <div className="flex items-center justify-center gap-[8px] min-h-screen">
+      <div className="w-[200px] h-[200px] rounded-full bg-[#3b82f6]"></div>
+      <div className="w-[200px] h-[200px] rounded-full bg-[#ef4444]"></div>
+      <div className="w-[200px] h-[200px] rounded-full bg-[#22c55e]"></div>
+    </div>
+  );
+}
